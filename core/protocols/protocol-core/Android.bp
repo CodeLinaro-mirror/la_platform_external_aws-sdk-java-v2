@@ -1,0 +1,11 @@
+java_library_host {
+    name: "awssdk-protocol-core",
+    srcs: ["src/main/**/*.java"],
+    libs: ["awssdk-annotations"],
+    static_libs: ["awssdk-sdk-core"],
+    target: {
+        windows: {
+            enabled: true,
+        },
+    },
+}
