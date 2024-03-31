@@ -1,0 +1,10 @@
+java_library_host {
+    name: "awssdk-third-party-jackson-core",
+    static_libs: ["jackson-core"],
+    jarjar_rules: "jarjar-rules.txt",
+    target: {
+        windows: {
+            enabled: true,
+        },
+    },
+}
