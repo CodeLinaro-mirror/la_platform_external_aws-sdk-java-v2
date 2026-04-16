@@ -7,10 +7,10 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/aws/aws-sdk-java-v2.git"
+    version: "ed3ca062d4cd3628db38179106c6008a80a6c8db"
+    closest_version: "2.24.3"
     primary_source: true
   }
-  version: "2.24.3"
   last_upgrade_date { year: 2024 month: 2 day: 21 }
   license_type: NOTICE
 }
-
